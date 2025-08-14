@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping web</title>
+    <link rel="stylesheet" href="/asset/main.css">
+    <link rel="stylesheet" href="/asset/base.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/0df6635305.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="grid">
+                <!-- Navbar -->
+                <nav class="navbar">
+                    <ul class="navbar_list">
+                        <li class="navbar_item navbar_item--modqr navbar_item--separate">
+                            Download app
+                            <div class="navbar_item--qr">
+                                <img src="/img/QRcode.png" alt="QR code" class="navbar_item--qr--img">
+                                <div class="navbar_item--qr--apps">
+                                    <a class="navbar_item--qr--download" href=""><img src="/img/appstore.png" alt="appstore" class="apps-img"></a>
+                                    <a class="navbar_item--qr--download" href=""><img src="/img/chplay.png" alt="chplay" class="apps-img"></a>                                                 
+                                </div>
+                            </div>
+                        </li>
+                        <li class="navbar_item">
+                            <span class="connect">Connect</span>
+                            <a href="" class="navbar_item--link"><i class="navbar_item--icon fa-brands fa-facebook"></i></a>
+                            <a href="" class="navbar_item--link"><i class="navbar_item--icon fa-brands fa-square-instagram"></i></i></a>
+                        </li>
+                    </ul>
+                    <ul class="navbar_list">
+                        <!-- Notification -->
+                        <li class="navbar_item navbar_item--modnotifi">
+                            <a href="" class="navbar_item--link">
+                                <a href="" class="navbar_item--link"><i class="navbar_item--icon fa-solid fa-bell"></i></a>
+                                Notification
+                            </a>
+                            <div class="navbar_notifi">
+                                <div class="notifi--header">
+                                    <h3>Newest Notifications</h3>                                   
+                                </div>
+                                <ul class="notifi_list">
+                                    <li class="notifi_list--item notifi_list--item--viewed">
+                                        <a class="notifi_list--link" href="">
+                                            <img src="/img/dior.png" alt="dior" class="notifi_list--img">
+                                            <div class="notifi_list--info">
+                                                <span class="list_info-name">Dior perfume</span>
+                                                <span class="list_info-description">This shit is fking amazing.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="notifi_list--item notifi_list--item--viewed">
+                                        <a class="notifi_list--link" href="">
+                                            <img src="/img/rtx3060.png" alt="dior" class="notifi_list--img">
+                                            <div class="notifi_list--info">
+                                                <span class="list_info-name">RTX 3060</span>
+                                                <span class="list_info-description">This card is decent enough.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="notifi_list--item notifi_list--item--viewed">
+                                        <a class="notifi_list--link" href="">
+                                            <img src="/img/rx6700xt.png" alt="dior" class="notifi_list--img">
+                                            <div class="notifi_list--info">
+                                                <span class="list_info-name">RX 6700XT</span>
+                                                <span class="list_info-description">Damn i love this !</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                                <footer class="notifi_footer">
+                                    <a class="notifi_footer--btn" href="">View all</a>
+                                </footer>
+                            </div>
+                        </li>
+                        <!-- Help -->
+                        <li class="navbar_item">
+                            <a href="" class="navbar_item--link">
+                                <a href="" class="navbar_item--link"><i class="navbar_item--icon fa-solid fa-flag"></i></a>                              
+                                Help
+                            </a>
+                        </li>
+                        <!-- Sign in - Sign out -->
+                        <li class="navbar_item navbar_item--strong navbar_item--separate">Sign up</li>
+                        <li class="navbar_item navbar_item--strong">Sign in</li>
+                    </ul>
+                </nav> 
+                <!-- Header search -->
+                <div class="navbar__search">
+                    <!-- Shop logo -->
+                    <div class="navbar__search--logo">
+                        <a style="text-decoration: none;" href=""><img src="/img/shoplogo.png" alt="" class="search__logo--img"></a>
+                    </div>
+                    <!-- Search bar -->
+                    <div class="navbar__search-bar">
+                        <div class="navbar__search-bar--wrap">                         
+                            <input class="search-bar__input" placeholder="Find something...."></inpunt>
+                            <div class="search-bar__history">
+                                <h3 class="search-bar__history--tittle">Search History</h3>
+                                <ul class="search-bar__history--list">
+                                    <li class="history--list-item"><a class="history--list-item-link" href="">rx 6700xt</a></li>
+                                    <li class="history--list-item"><a class="history--list-item-link" href="">dior</a></li>
+                                    <li class="history--list-item"><a class="history--list-item-link" href="">rtx 3060</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="search-bar__select">
+                            <span class="search-bar__select--label">In this Shop</span>
+                            <i class="search-bar__select--icon fa-solid fa-chevron-down"></i>
+
+                            <ul class="search-bar__select--option">
+                                <li class="select--option-item">
+                                    <p class="option-item--text">In this Shop</p>
+                                    <i class="option-item--icon fa-sharp fa-solid fa-check"></i>
+                                </li>
+                                <li class="select--option-item">
+                                    <p class="option-item--text">In PrestaShop</p>
+                                    <i class="option-item--icon fa-sharp fa-solid fa-check"></i>
+                                </li>
+                            </ul>
+
+                        </div>
+                        <button class="search-bar--btn">
+                            <i class="search-bar--icon fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                    <!-- Cart -->
+                    <div class="navbar__search--cart">
+                        <div class="cart__wrap">
+                            <i class="cart__icon fa-solid fa-cart-shopping"></i>
+                            <!-- No product cart -->
+                            <div class="cart__list cart__empty">
+                                <img src="/img/cartempty.png" alt="" class="cart__empty--img">
+                                <span class="cart__empty--message">There aren't any products !</span>
+                            </div>
+                        </div>                     
+                    </div>
+                </div>               
+            </div>
+        </header>
+        <!-- Container -->
+        <div class="container">
+            <div class="grid">
+                <div class="grid__row container__content">
+                    <div class="grid__column-2">                      
+                        <nav class="category">
+                            <h3 class="category__heading">
+                                <i class="category__icon fa-solid fa-list-ul"></i>
+                                Category
+                            </h3>
+                            <ul class="category__list">
+                                <li class="category__item category__item-active">
+                                    <a href="" class="category__item--link">Graphic Cards</a>
+                                </li>
+                                <li class="category__item">
+                                    <a href="" class="category__item--link">Nvdia Cards</a>
+                                </li>
+                                <li class="category__item">
+                                    <a href="" class="category__item--link">Radeon Cards</a>
+                                </li>
+                                <li class="category__item">
+                                    <a href="" class="category__item--link">Intel Cards</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="grid__column-10">
+                        <div class="home-filter">
+                            <span class="select-input__label">Sort by</span>
+                            <button class="btn select-input__label--btn">Top Products</button>
+                            <button class="btn btn--primary select-input__label--btn">Best Seller</button>
+                            <button class="btn select-input__label--btn">Newest</button>
+                            <div class="select-input">
+                                <span class="select-input__label">Price</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                                <ul class="select-input__list">
+                                    <li class="select-input__item">
+                                        <a href="" class="select-input__link">Price: Low to High</a>
+                                    </li>
+                                    <li class="select-input__item">
+                                        <a href="" class="select-input__link">Price: High to Low</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="home-filter__page">
+                                <span class="page-num">
+                                    <span class="page-num__current">1</span>/14                          
+                                </span>
+                                <div class="home-filter__page-control">
+                                    <a class="page-control__btn page-control__btn--disable" href="">
+                                        <i class="page-control__btn--icon fa-solid fa-chevron-left"></i>
+                                    </a>
+                                    <a class="page-control__btn" href="">
+                                        <i class="page-control__btn--icon fa-solid fa-chevron-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="home-products">
+                            <div class="grid__row">
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rx6700xt.png');"></div>
+                                        <h4 class="home-products__item-name">MSI Radeon RX 6700XT GamingX 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">7.800.000đ</span>
+                                            <span class="home-products__item-price-new">6.240.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">AMD Radeon</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">10%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rx6700xt.png');"></div>
+                                        <h4 class="home-products__item-name">MSI Radeon RX 6700XT GamingX 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">7.800.000đ</span>
+                                            <span class="home-products__item-price-new">6.240.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">AMD Radeon</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">10%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rx6700xt.png');"></div>
+                                        <h4 class="home-products__item-name">MSI Radeon RX 6700XT GamingX 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">7.800.000đ</span>
+                                            <span class="home-products__item-price-new">6.240.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">AMD Radeon</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">10%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rx6700xt.png');"></div>
+                                        <h4 class="home-products__item-name">MSI Radeon RX 6700XT GamingX 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">7.800.000đ</span>
+                                            <span class="home-products__item-price-new">6.240.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">AMD Radeon</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">10%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rx6700xt.png');"></div>
+                                        <h4 class="home-products__item-name">MSI Radeon RX 6700XT GamingX 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">7.800.000đ</span>
+                                            <span class="home-products__item-price-new">6.240.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">AMD Radeon</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">10%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rtx3060.png');"></div>
+                                        <h4 class="home-products__item-name">ASUS ROGSTRIX Geforce RTX 3060 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">9.900.000đ</span>
+                                            <span class="home-products__item-price-new">8.492.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">Nvdia</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">15%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rtx3060.png');"></div>
+                                        <h4 class="home-products__item-name">ASUS ROGSTRIX Geforce RTX 3060 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">9.900.000đ</span>
+                                            <span class="home-products__item-price-new">8.492.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">Nvdia</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">15%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rtx3060.png');"></div>
+                                        <h4 class="home-products__item-name">ASUS ROGSTRIX Geforce RTX 3060 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">9.900.000đ</span>
+                                            <span class="home-products__item-price-new">8.492.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">Nvdia</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">15%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rtx3060.png');"></div>
+                                        <h4 class="home-products__item-name">ASUS ROGSTRIX Geforce RTX 3060 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">9.900.000đ</span>
+                                            <span class="home-products__item-price-new">8.492.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">Nvdia</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">15%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid__column-2-4">
+                                    <div class="home-products__item">
+                                        <div class="home-products__item-img" style="background-image: url('/img/rtx3060.png');"></div>
+                                        <h4 class="home-products__item-name">ASUS ROGSTRIX Geforce RTX 3060 12GB</h4>
+                                        <div class="home-products__item-price">
+                                            <span class="home-products__item-price-old">9.900.000đ</span>
+                                            <span class="home-products__item-price-new">8.492.000đ</span>
+                                        </div>
+                                        <div class="home-products__action">
+                                            <span class="home-products__action-like home-products__action-like--like">
+                                                <i class="home-products__action-like-icon--empty fa-regular fa-heart"></i>
+                                                <i class="home-products__action-like-icon--fill fa-solid fa-heart"></i>
+                                            </span>
+                                            <div class="home-products__action-rate">
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="home-products__info">
+                                            <span class="home-products__info-brand">Nvdia</span>
+                                            <span class="home-products__info-origin">Taiwan</span>
+                                        </div>
+                                        <div class="home-products__item-favorite">
+                                            <i class="fa-solid fa-check"></i>
+                                            Favorite
+                                        </div>
+                                        <div class="home-products__item-saleoff">
+                                            <span class="home-products__item-saleoff--percent">15%</span>
+                                            <span class="home-products__item-saleoff--label">OFF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul class="pagination">
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">
+                                    <i class="pagination-item__icon fa-solid fa-chevron-left"></i>
+                                </a>
+                            </li>
+                            <li class="pagination-item pagination-item--active">
+                                <a href="" class="pagination-item__link">1</a>
+                            </li>
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">2</a>
+                            </li>
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">3</a>
+                            </li>
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">4</a>
+                            </li>
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">5</a>
+                            </li>
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">...</a>
+                            </li>
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">14</a>
+                            </li>
+                            <li class="pagination-item">
+                                <a href="" class="pagination-item__link">
+                                    <i class="pagination-item__icon fa-solid fa-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>                    
+        </div>
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="grid">
+                <div class="grid__row">
+                    <div class="grid__column-2-4">
+                        <h3 class="footer-heading">Custumer Suport</h3>
+                        <ul class="footer-list">
+                            <li>
+                                <a href="" class="footer-list__item-link">Help center</a>
+                            </li>
+                            <li>
+                                <a href="" class="footer-list__item-link">Pestashop Mall</a>
+                            </li>
+                            <li>
+                                <a href="" class="footer-list__item-link">Instruction</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="grid__column-2-4">
+                        <h3 class="footer-heading">About us</h3>
+                        <ul class="footer-list">
+                            <li>
+                                <a href="" class="footer-list__item-link">About Pestashop</a>
+                            </li>
+                            <li>
+                                <a href="" class="footer-list__item-link">Pestashop's License</a>
+                            </li>
+                            <li>
+                                <a href="" class="footer-list__item-link">Pestashop Recruitment</a>
+                            </li>                       
+                        </ul>
+                    </div>
+                    <div class="grid__column-2-4">              
+                    </div>
+                    <div class="grid__column-2-4">
+                        <h3 class="footer-heading">Follow us</h3>
+                        <ul class="footer-list">
+                            <li>
+                                <a href="" class="footer-list__item-link"><i class="item-icon fa-brands fa-facebook"></i>Facebook</a>
+                            </li>
+                            <li>
+                                <a href="" class="footer-list__item-link"><i class="item-icon fa-brands fa-square-instagram"></i>Instagram</a>
+                            </li>
+                            <li>
+                                <a href="" class="footer-list__item-link"><i class="item-icon fa-brands fa-twitter"></i>Twitter</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="grid__column-2-4">
+                        <h3 class="footer-heading">Open Shop in App</h3>
+                        <div class="footer__open-app">
+                            <img src="/img/QRcode.png" class="footer__open-app-QR">
+                            <div class="footer__open-store">
+                                <a href=""><img src="/img/chplay.png" alt="" class="footer__open-store__img"></a>
+                                <a href=""><img src="/img/appstore.png" alt="" class="footer__open-store__img"></a>             
+                            </div>
+                        </div>
+                    </div>
+                </div>                        
+            </div> 
+            <div class="footer__bottom">
+                <div class="grid">
+                    <h3 class="footer__bottom-mes">@This is the footer bottom i dont know what to write LOL</h3>
+                </div>
+            </div>               
+        </footer>       
+        <!-- Sign in/Sign up modal box -->
+        <!-- <div class="modal">
+            <div class="modal__overlay"></div>
+            <div class="modal__body">
+                <div class="auth-form">
+                    <div class="auth-form__container">
+                    <div class="auth-form__header">
+                        <h3 class="auth-form__header--tittle">Sign Up</h3>
+                        <span class="auth-form__switch-btn">Sign In</span>
+                    </div>
+
+                    <div class="auth-form__form">
+                        <div class="auth-form__group">
+                            <input type="text" class="auth-form__input" placeholder="Enter Email">
+                        </div>
+                        <div class="auth-form__group">
+                            <input type="text" class="auth-form__input" placeholder="Enter Password">
+                        </div>
+                        <div class="auth-form__group">
+                            <input type="text" class="auth-form__input" placeholder="Re-Enter Password">
+                        </div>
+                    </div>
+
+                    <div class="auth-form__term">
+                        <p class="auth-form-term--text">
+                            By sign in, you have agreed to our
+                            <a class="auth-form-term--link" href="">Terms conditions</a> &
+                            <a class="auth-form-term--link" href="">Security policies</a> 
+                        </p>
+                    </div>
+
+                    <div class="auth-form__control">
+                        <button class="btn btn--back btn--normal">BACK</button>
+                        <button class="btn btn--primary">SIGN IN</button>
+                    </div>
+                    </div>   
+                    
+                    <div class="auth-form__socials">
+                        <a href="" class="socials-fb btn btn--size-s btn--with-icon">
+                            <i class="socials-icon fa-brands fa-square-facebook"></i>
+                            <span class="socials--tittle">Connect to Facebook</span>
+                            
+                        </a>
+                        <a href="" class="socials-gg btn btn--size-s btn--with-icon">
+                            <i class="socials-icon fa-brands fa-google"></i>
+                            <span class="socials--tittle">Connect to Google</span>
+                            
+                        </a>
+                    </div>               
+                </div>
+                <div class="auth-form">
+                    <div class="auth-form__container">
+                    <div class="auth-form__header">
+                        <h3 class="auth-form__header--tittle">Sign In</h3>
+                        <span class="auth-form__switch-btn">Sign Up</span>
+                    </div>
+
+                    <div class="auth-form__form">
+                        <div class="auth-form__group">
+                            <input type="text" class="auth-form__input" placeholder="Enter Email">
+                        </div>
+                        <div class="auth-form__group">
+                            <input type="text" class="auth-form__input" placeholder="Enter Password">
+                        </div>                       
+                    </div>
+
+                    <div class="auth-form__term">
+                        <div class="auth-form__help">
+                            <a href="" class="auth-form__help--link">Forgot Password</a>
+                            <span class="auth-form__help-separate"></span>
+                            <a href="" class="auth-form__help--link">Required Assistant ?</a>
+                        </div>
+                    </div>
+
+                    <div class="auth-form__control">
+                        <button class="btn btn--back btn--normal">BACK</button>
+                        <button class="btn btn--primary">SIGN UP</button>
+                    </div>
+                    </div>   
+                    
+                    <div class="auth-form__socials">
+                        <a href="" class="socials-fb btn btn--size-s btn--with-icon">
+                            <i class="socials-icon fa-brands fa-square-facebook"></i>
+                            <span class="socials--tittle">Sign in to Facebook</span>
+                            
+                        </a>
+                        <a href="" class="socials-gg btn btn--size-s btn--with-icon">
+                            <i class="socials-icon fa-brands fa-google"></i>
+                            <span class="socials--tittle">Sign in to Google</span>
+                            
+                        </a>
+                    </div>
+                </div>
+            </div>           
+        </div> -->
+    </div>
+</body>
+</html>
